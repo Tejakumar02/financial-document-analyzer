@@ -6,13 +6,13 @@ An AI-powered financial document analysis system built with **CrewAI**, **FastAP
 
 ## 📋 Table of Contents
 
-1. [Project Overview](files/README.md#project-overview)
-2. [Bugs Found & Fixed](files/README.md#bugs-found--fixed)
-3. [Setup & Installation](files/README.md#setup--installation)
-4. [Usage](files/README.md#usage)
-5. [API Documentation](files/README.md#api-documentation)
-6. [Bonus Features](files/README.md#bonus-features)
-7. [Architecture](files/README.md#architecture)
+1. [Project Overview](#project-overview)
+2. [Bugs Found & Fixed](#bugs-found--fixed)
+3. [Setup & Installation](#setup--installation)
+4. [Usage](#usage)
+5. [API Documentation](#api-documentation)
+6. [Bonus Features](#bonus-features)
+7. [Architecture](#architecture)
 
 ---
 
